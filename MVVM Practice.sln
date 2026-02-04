@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVVM Practice", "MVVM Practice.csproj", "{1A8A63E3-9CDF-4B28-BEE9-BA68FCBC96F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A8A63E3-9CDF-4B28-BEE9-BA68FCBC96F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A8A63E3-9CDF-4B28-BEE9-BA68FCBC96F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A8A63E3-9CDF-4B28-BEE9-BA68FCBC96F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A8A63E3-9CDF-4B28-BEE9-BA68FCBC96F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A8BBAA96-EA3B-4D2B-8F4B-73F6F52B66BB}
+	EndGlobalSection
+EndGlobal
